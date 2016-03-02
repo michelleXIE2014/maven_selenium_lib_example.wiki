@@ -24,3 +24,6 @@ hiptest publisher
 5. [install brew](http://coolestguidesontheplanet.com/installing-homebrew-os-x-yosemite-10-10-package-manager-unix-apps/)
 
 
+### To do list:    
+- add http request to application API to prepare the data and clean up the data    
+- security consideration

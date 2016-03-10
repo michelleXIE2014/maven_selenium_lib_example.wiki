@@ -23,6 +23,8 @@ hiptest publisher
 
 5. [install brew](http://coolestguidesontheplanet.com/installing-homebrew-os-x-yosemite-10-10-package-manager-unix-apps/)
 
+6. [maven architecture and lifecycle](http://stackoverflow.com/questions/16205778/what-is-the-difference-relation-between-maven-goals-and-phases)
+
 
 ### To do list:    
 - add http request to application API to prepare the data and clean up the data    
